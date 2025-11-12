@@ -1,0 +1,113 @@
+# -------------------------------------------------------------------
+# ForkOn Monorepo .gitignore
+# Modules: Java / Maven / Spring Boot / React Frontend / IntelliJ
+# -------------------------------------------------------------------
+
+### Maven ###
+target/
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# Maven local build output and release backup files
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+### Gradle Wrapper (if added later) ###
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+### Logs ###
+*.log
+*.log.*
+logs/
+**/logs/
+spring.log
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+*.iws
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### Eclipse / STS ###
+.classpath
+.project
+.settings/
+
+### Mac / Windows / Linux OS ###
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+Icon?
+.Spotlight-V100
+.Trashes
+
+### Node / Frontend (Vite, React, npm, etc.) ###
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+frontend/.next/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+
+### Logs / temporary files ###
+*.tmp
+*.swp
+*.bak
+*.orig
+*.rej
+
+### IDE crash or auto-save files ###
+*.idea_modules
+.idea_modules/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+### Docker / Deployment ###
+*.pid
+docker-compose.override.yml
+.env
+.env.local
+.env.*.local
+
+### Testing / Coverage ###
+*.exec
+*.coverage
+*.ec
+*.out
+test-output/
+**/surefire-reports/
+**/failsafe-reports/
+jacoco.exec
+**/jacoco/
+.coverage/
+.clover/
+.idea/coverage/
+
+### Temporary scripts or data ###
+tmp/
+temp/
+**/tmp/
+**/temp/
+.cache/
+**/.cache/
